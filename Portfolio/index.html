@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://alpacamed.com">
+    <link rel="preconnect" href="https://www.medesk.ru">
+    <link rel="preconnect" href="https://meleto.org">
+    <link rel="preconnect" href="https://blood5.ru">
+    <link rel="stylesheet" href="styles.css?v=20260616-impact-refresh">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="На главную" data-i18n-aria-label="brandAria">Anna Lomagina</a>
+      <div class="header-actions">
+        <nav class="nav" aria-label="Основная навигация" data-i18n-aria-label="navAria">
+          <a href="#about" data-i18n="navAbout">Обо мне</a>
+          <a href="#portfolio" data-i18n="navPortfolio">Портфолио</a>
+          <a href="#contact" data-i18n="navContact">Контакты</a>
+        </nav>
+        <div class="language-switcher" role="group" aria-label="Переключить язык" data-i18n-aria-label="languageAria">
+          <button class="language-option is-active" type="button" data-lang="ru" aria-pressed="true">RU</button>
+          <button class="language-option" type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">product content / UX writing / content strategy</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Anna Lomagina</h1>
+          <h2 class="hero-subtitle" data-i18n="heroSubtitle">Product content, UX writing and content strategy for MedTech, SaaS and B2B products</h2>
+          <p data-i18n="heroText">
+            Я контент-редактор, UX writer и контент-стратег: помогаю сложным продуктам
+            объяснять ценность, обучать пользователей и говорить с рынком человеческим языком.
+          </p>
+          <a class="primary-action" href="#portfolio" data-i18n="heroAction">Смотреть проекты</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="anna-lomagina.jpg" alt="Anna Lomagina" onerror="this.closest('.hero-photo').classList.add('is-missing'); this.remove();">
+          <figcaption>Anna Lomagina</figcaption>
+        </figure>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow" data-i18n="aboutEyebrow">Подход</p>
+          <h2 id="about-title" data-i18n="aboutTitle">Не просто тексты, а продуктовая коммуникационная система</h2>
+        </div>
+        <p data-i18n="aboutText">
+          Я соединяю позиционирование, UX-логику, редакционные форматы, tone of voice
+          и обучение пользователей, чтобы продукт был понятен в интерфейсе, маркетинге и комьюнити.
+        </p>
+      </section>
+
+      <section class="section portfolio" id="portfolio" aria-labelledby="portfolio-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="portfolioEyebrow">Portfolio</p>
+          <h2 id="portfolio-title" data-i18n="portfolioTitle">Проекты по коммуникационным задачам</h2>
+          <p class="section-summary" data-i18n="portfolioText">B2B-проекты, где я отвечала за контент, UX-коммуникацию и привлечение специалистов.</p>
+        </div>
+
+        <div class="portfolio-categories" role="group" aria-label="Типы проектов" data-i18n-aria-label="categoryAria">
+          <button class="category-button is-active" type="button" data-category-filter="all" data-i18n="allProjectsCategory">
+            Все проекты
+          </button>
+          <button class="category-button" type="button" data-category-filter="content" data-i18n="contentCategory">
+            Контент и редакционные системы
+          </button>
+          <button class="category-button" type="button" data-category-filter="ux-acquisition" data-i18n="uxAcquisitionCategory">
+            Tutorial
+          </button>
+        </div>
+
+        <div class="workplace-tabs" role="tablist" aria-label="Места работы" data-i18n-aria-label="workplaceAria">
+          <button class="tab is-active" type="button" role="tab" aria-selected="true" aria-controls="alpaca-panel" id="alpaca-tab" data-project="alpaca" data-categories="content" data-category="content" data-tags="content product-content medtech website-content tone-of-voice">
+            <span>Alpaca</span>
+            <small data-i18n="alpacaCardFocus">Весь контент для платформы клиник</small>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="medesk-panel" id="medesk-tab" data-project="medesk" data-categories="content" data-category="content" data-tags="content editorial-content b2b-healthcare expert-interviews clinic-managers">
+            <span>Medesk</span>
+            <small data-i18n="medeskCardFocus">Блог и вовлечение для медицинской CRM</small>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="meleto-panel" id="meleto-tab" data-project="meleto" data-categories="content ux-acquisition" data-category="ux-acquisition" data-tags="content tutorial onboarding-ux specialist-acquisition content-infrastructure teacher-acquisition community">
+            <span>Meleto</span>
+            <small data-i18n="meletoCardFocus">Контент для привлечения преподавателей</small>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="midlinesoft-panel" id="midlinesoft-tab" data-project="midlinesoft" data-categories="ux-acquisition" data-category="ux-acquisition" data-tags="tutorial onboarding-ux ux-writing product-education telemedicine doctor-engagement">
+            <span data-i18n="moreProjectsTab">Medlinesoft</span>
+            <small data-i18n="midlineCardFocus">UX и обучение для телемедицины</small>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="vetsy-panel" id="vetsy-tab" data-project="vetsy" data-categories="ux-acquisition" data-category="ux-acquisition" data-tags="tutorial onboarding-ux specialist-acquisition veterinary onboarding community">
+            <span>Vetsy</span>
+            <small data-i18n="vetsyCardFocus">Привлечение ветеринаров к онлайн-консультациям</small>
+          </button>
+          <button class="tab" type="button" role="tab" aria-selected="false" aria-controls="krov5-panel" id="krov5-tab" data-project="krov5" data-categories="content" data-category="content" data-tags="content medical-storytelling social-impact donor-engagement">
+            <span data-i18n="krov5Name">Кровь5</span>
+            <small data-i18n="krov5CardFocus">Медиа и вовлечение доноров костного мозга</small>
+          </button>
+        </div>
+
+        <article class="project-panel is-active" id="alpaca-panel" role="tabpanel" aria-labelledby="alpaca-tab" data-panel="alpaca" data-categories="content" data-category="content" data-tags="content product-content medtech website-content tone-of-voice">
+          <div class="preview-frame" aria-label="Превью сайта Alpaca" data-i18n-aria-label="alpacaPreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>alpacamed.com</p>
+            </div>
+            <img class="preview-image" src="preview-alpaca-ru.png?v=impact-refresh" data-preview-ru="preview-alpaca-ru.png?v=impact-refresh" data-preview-en="preview-alpaca-en.png?v=impact-refresh" alt="Минималистичное превью главной Alpaca" data-i18n-alt="alpacaPreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="alpacaEyebrow">Alpaca / medical software</p>
+            <h3 data-i18n="alpacaTitle">Полная концепция сайта для медицинской платформы</h3>
+            <p data-i18n="alpacaText">
+              Для Alpaca я сделала сайт полностью: продумала контентную структуру,
+              концепцию подачи, дизайн-направление, tone of voice и тексты, которые
+              объясняют сложный медицинский продукт человеческим языком.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagProductContent">Product content</span>
+              <span data-i18n="tagMedtech">MedTech</span>
+              <span data-i18n="tagWebsiteContent">Website content</span>
+              <span data-i18n="tagToneOfVoice">Tone of voice</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="alpacaPoint1">Контентная архитектура лендинга и ключевых разделов</li>
+              <li data-i18n="alpacaPoint2">Концепция дизайна и визуальной подачи продукта</li>
+              <li data-i18n="alpacaPoint3">Tone of voice: уверенный, понятный, технологичный</li>
+              <li data-i18n="alpacaPoint4">Тексты сайта, продуктовые формулировки и блоговая логика</li>
+            </ul>
+            <div class="impact-block" aria-label="Impact">
+              <h4 data-i18n="impactLabel">Impact</h4>
+              <ul class="impact-list">
+                <li><strong data-i18n="alpacaImpact1Value">AI search</strong><span data-i18n="alpacaImpact1Text">сайт появился в AI-поиске за счёт встроенного агента и структуры контента</span></li>
+                <li><strong data-i18n="alpacaImpact2Value">до 80</strong><span data-i18n="alpacaImpact2Text">живых лидов в месяц давали кампании Meta и Google</span></li>
+                <li><strong data-i18n="alpacaImpact3Value">Sales content</strong><span data-i18n="alpacaImpact3Text">контент и визуал сейлз-материалов, лид-магнитов и рекламных креативов</span></li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a class="primary-action" href="https://alpacamed.com/" target="_blank" rel="noreferrer" data-i18n="siteAction">Перейти на сайт</a>
+              <a class="secondary-action" href="https://alpacamed.com/blog/" target="_blank" rel="noreferrer" data-i18n="blogAction">Почитать блог Alpaca</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-panel" id="medesk-panel" role="tabpanel" aria-labelledby="medesk-tab" data-panel="medesk" data-categories="content" data-category="content" data-tags="content editorial-content b2b-healthcare expert-interviews clinic-managers" hidden>
+          <div class="preview-frame" aria-label="Превью главной Medesk" data-i18n-aria-label="medeskPreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>medesk.ru</p>
+            </div>
+            <img class="preview-image" src="preview-medesk-ru.png?v=framed-preview" data-preview-ru="preview-medesk-ru.png?v=framed-preview" data-preview-en="preview-medesk-en.png?v=framed-preview" alt="Минималистичное превью главной Medesk" data-i18n-alt="medeskPreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="medeskEyebrow">Medesk / editorial B2B healthcare content</p>
+            <h3 data-i18n="medeskTitle">Блог и кейсы о реальном управлении клиниками</h3>
+            <p data-i18n="medeskText">
+              Для Medesk я делала редакционный блок: записывала интервью с управленцами клиник,
+              вытаскивала из разговоров практические управленческие инсайты и превращала их
+              в кейсы, которые показывали продукт через опыт клиентов.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagEditorialContent">Editorial content</span>
+              <span data-i18n="tagB2BHealthcare">B2B healthcare</span>
+              <span data-i18n="tagExpertInterviews">Expert interviews</span>
+              <span data-i18n="tagClinicManagers">Clinic managers</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="medeskPoint1">Интервью с главврачами, директорами и управляющими клиник</li>
+              <li data-i18n="medeskPoint2">Клиентские кейсы о внедрении МИС и изменениях в процессах</li>
+              <li data-i18n="medeskPoint3">Редакционная структура материалов для B2B-аудитории</li>
+              <li data-i18n="medeskPoint4">Акцент на живой управленческий опыт вместо общих отраслевых статей</li>
+            </ul>
+            <div class="impact-block" aria-label="Impact">
+              <h4 data-i18n="impactLabel">Impact</h4>
+              <ul class="impact-list">
+                <li><strong data-i18n="medeskImpact1Value">+50%</strong><span data-i18n="medeskImpact1Text">органического трафика блога</span></li>
+                <li><strong data-i18n="medeskImpact2Value">6 000</strong><span data-i18n="medeskImpact2Text">посещений блога в месяц</span></li>
+                <li><strong data-i18n="medeskImpact3Value">Product insight</strong><span data-i18n="medeskImpact3Text">контент помог адаптировать продукт под нужды клиник</span></li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a class="primary-action" href="https://www.medesk.ru/blog/" target="_blank" rel="noreferrer" data-i18n="medeskBlogAction">Смотреть сайт</a>
+              <a class="secondary-action" href="https://www.medesk.ru/blog/tags/interview/" target="_blank" rel="noreferrer" data-i18n="medeskInterviewAction">Смотреть интервью</a>
+            </div>
+          </div>
+
+          <div class="case-library" aria-label="Подборка интервью и кейсов Medesk" data-i18n-aria-label="medeskLibraryAria">
+            <div class="case-library-heading">
+              <p class="eyebrow" data-i18n="medeskLibraryEyebrow">Топ интервью блога</p>
+              <h4 data-i18n="medeskLibraryTitle">Материалы с медэкспертами и руководителями клиник</h4>
+            </div>
+            <div class="case-links">
+              <a class="case-link" href="https://www.medesk.ru/blog/2018-03-13-zhivov1/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle1Title">Как врачу открыть свою частную практику?</strong>
+                <p data-i18n="medeskArticle1Text">Интервью с Алексеем Живовым, главным врачом Ильинской больницы, о роли врача-управленца.</p>
+              </a>
+              <a class="case-link" href="https://www.medesk.ru/blog/2018-05-16-case-online-booking/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle2Title">Использование онлайн-записи в клинике</strong>
+                <p data-i18n="medeskArticle2Text">Кейс Виктории Деминой, управляющей «Клиник-Эстетик», о пациентском сервисе и онлайн-записи.</p>
+              </a>
+              <a class="case-link" href="https://www.medesk.ru/blog/2019-07-02-doktor-ryadom/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle3Title">Опыт “Доктор рядом” с телемедициной</strong>
+                <p data-i18n="medeskArticle3Text">Разговор с Ольгой Дубровиной, телемедицинским директором сети клиник, о внедрении нового формата.</p>
+              </a>
+              <a class="case-link" href="https://www.medesk.ru/blog/2019-09-19-case-evamaria/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle4Title">Как молодой клинике подобрать МИС</strong>
+                <p data-i18n="medeskArticle4Text">Материал с Юлией Антюфеевой, руководителем маркетинга Центра семейной медицины “ЕваМария”.</p>
+              </a>
+              <a class="case-link" href="https://www.medesk.ru/blog/2019-10-31-case-malysheva/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle5Title">Какие возможности МИС нужны открывающимся клиникам</strong>
+                <p data-i18n="medeskArticle5Text">Кейс с Зариной Миргалеевой, финансовым директором Клиники снижения веса Елены Малышевой.</p>
+              </a>
+              <a class="case-link" href="https://www.medesk.ru/blog/2019-11-19-case-sesil/" target="_blank" rel="noreferrer">
+                <span data-i18n="interviewLabel">Интервью</span>
+                <strong data-i18n="medeskArticle6Title">Идеальная программа для управления клиникой</strong>
+                <p data-i18n="medeskArticle6Text">Интервью с Александром Блиновым, директором по развитию сети центров МРТ 24 и клиники “Сесиль”.</p>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-panel" id="krov5-panel" role="tabpanel" aria-labelledby="krov5-tab" data-panel="krov5" data-categories="content" data-category="content" data-tags="content medical-storytelling social-impact" hidden>
+          <div class="preview-frame" aria-label="Превью сайта Кровь5" data-i18n-aria-label="krov5PreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>blood5.ru</p>
+            </div>
+            <img class="preview-image" src="preview-blood5-ru.png?v=impact-refresh" data-preview-ru="preview-blood5-ru.png?v=impact-refresh" data-preview-en="preview-blood5-en.png?v=impact-refresh" alt="Минималистичное превью медиа Кровь5" data-i18n-alt="krov5PreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="krov5Eyebrow">Кровь5 / medical storytelling and social impact</p>
+            <h3 data-i18n="krov5Title">Спецмедиа о донорах костного мозга</h3>
+            <p data-i18n="krov5Text">
+              Для Кровь5 фокус был не в продуктовой продаже, а в медицинском просвещении и доверии:
+              через человеческие истории, объяснение регистра и живой редакционный тон вовлекать
+              подписчиков и потенциальных доноров костного мозга.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagMedicalStorytelling">Medical storytelling</span>
+              <span data-i18n="tagSocialImpact">Social impact / NGO</span>
+              <span data-i18n="tagDonorEngagement">Donor engagement</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="krov5Point1">Редакционная подача сложной медицинской темы через личные истории</li>
+              <li data-i18n="krov5Point2">Контент для вовлечения подписчиков и потенциальных доноров в регистр</li>
+              <li data-i18n="krov5Point3">Материалы, которые снижали страх перед донорством костного мозга</li>
+              <li data-i18n="krov5Point4">Связь медицинского объяснения, эмпатии и социального действия</li>
+            </ul>
+            <div class="impact-block" aria-label="Impact">
+              <h4 data-i18n="impactLabel">Impact</h4>
+              <ul class="impact-list">
+                <li><strong data-i18n="krov5Impact1Value">7 400</strong><span data-i18n="krov5Impact1Text">привлечённых подписчиков во ВКонтакте</span></li>
+                <li><strong data-i18n="krov5Impact2Value">25 086</strong><span data-i18n="krov5Impact2Text">новых потенциальных доноров в регистре в 2019 году</span></li>
+                <li><strong data-i18n="krov5Impact3Value">Первое спецмедиа</strong><span data-i18n="krov5Impact3Text">о донорстве костного мозга и личных историях доноров</span></li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a class="primary-action" href="https://blood5.ru/" target="_blank" rel="noreferrer" data-i18n="krov5SiteAction">Смотреть сайт</a>
+              <a class="secondary-action" href="https://vk.ru/publicblood5" target="_blank" rel="noreferrer" data-i18n="krov5VkAction">Сообщество VK</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-panel" id="vetsy-panel" role="tabpanel" aria-labelledby="vetsy-tab" data-panel="vetsy" data-categories="ux-acquisition" data-category="ux-acquisition" data-tags="tutorial onboarding-ux specialist-acquisition veterinary onboarding community" hidden>
+          <div class="preview-frame" aria-label="Превью сайта Vetsy" data-i18n-aria-label="vetsyPreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>vetsy.ru</p>
+            </div>
+            <img class="preview-image" src="preview-vetsy-ru.png?v=framed-preview" data-preview-ru="preview-vetsy-ru.png?v=framed-preview" data-preview-en="preview-vetsy-en.png?v=framed-preview" alt="Минималистичное превью продукта Vetsy" data-i18n-alt="vetsyPreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="vetsyEyebrow">Vetsy / doctor acquisition, onboarding and UX</p>
+            <h3 data-i18n="vetsyTitle">Обучение и подключение ветеринарных врачей к платформе</h3>
+            <p data-i18n="vetsyText">
+              Для Vetsy фокус проекта — не только контент для владельцев питомцев, а отдельная
+              коммуникационная система для врачей: как объяснить ценность платформы, провести
+              специалиста через подключение и помочь ему уверенно начать работать онлайн.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagSpecialistAcquisition">Specialist acquisition</span>
+              <span data-i18n="tagVeterinary">Veterinary</span>
+              <span data-i18n="tagOnboarding">Onboarding</span>
+              <span data-i18n="tagCommunity">Community</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="vetsyPoint1">Материалы для привлечения ветеринарных врачей на платформу</li>
+              <li data-i18n="vetsyPoint2">Онбординг и обучение специалистов работе с онлайн-консультациями</li>
+              <li data-i18n="vetsyPoint3">UX-логика сценариев: регистрация, модерация, профиль врача, первые консультации</li>
+              <li data-i18n="vetsyPoint4">Коммуникация ценности: персональная страница, отзывы и новые клиенты</li>
+            </ul>
+            <div class="impact-block" aria-label="Impact">
+              <h4 data-i18n="impactLabel">Impact</h4>
+              <ul class="impact-list">
+                <li><strong data-i18n="vetsyImpact1Value">87 лидов</strong><span data-i18n="vetsyImpact1Text">за кампанию привлечения ветеринаров и клиник</span></li>
+                <li><strong data-i18n="vetsyImpact2Value">65,52 ₽</strong><span data-i18n="vetsyImpact2Text">CPL по кампании</span></li>
+                <li><strong data-i18n="vetsyImpact3Value">13,51%</strong><span data-i18n="vetsyImpact3Text">CR в лидогенерации</span></li>
+                <li><strong data-i18n="vetsyImpact4Value">−отказы</strong><span data-i18n="vetsyImpact4Text">контент-онбординг сократил барьеры входа</span></li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a class="primary-action" href="https://vetsy.ru/" target="_blank" rel="noreferrer" data-i18n="vetsySiteAction">Открыть Vetsy</a>
+              <a class="secondary-action" href="https://promo.vetsy.ru/" target="_blank" rel="noreferrer" data-i18n="vetsyDoctorsAction">Раздел для врачей</a>
+              <a class="secondary-action" href="https://t.me/vetsy_news" target="_blank" rel="noreferrer" data-i18n="vetsyTelegramAction">Telegram для ветеринаров</a>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="project-panel" id="meleto-panel" role="tabpanel" aria-labelledby="meleto-tab" data-panel="meleto" data-categories="content ux-acquisition" data-category="ux-acquisition" data-tags="content tutorial onboarding-ux specialist-acquisition content-infrastructure teacher-acquisition community" hidden>
+          <div class="preview-frame" aria-label="Превью сайта Meleto" data-i18n-aria-label="meletoPreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>meleto.org/landing</p>
+            </div>
+            <img class="preview-image" src="preview-meleto-ru.png?v=framed-preview" data-preview-ru="preview-meleto-ru.png?v=framed-preview" data-preview-en="preview-meleto-en.png?v=framed-preview" alt="Минималистичное превью продукта Meleto" data-i18n-alt="meletoPreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="meletoEyebrow">Meleto / teacher acquisition and content infrastructure</p>
+            <h3 data-i18n="meletoTitle">Контентная инфраструктура для привлечения преподавателей</h3>
+            <p data-i18n="meletoText">
+              Для Meleto я выстраивала контент вокруг привлечения и вовлечения преподавателей:
+              от внешних каналов с полезными материалами до закрытого Telegram-сообщества,
+              где можно обсуждать продукт, фичи, сценарии занятий и опыт работы на платформе.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagSpecialistAcquisition">Specialist acquisition</span>
+              <span data-i18n="tagContentInfrastructure">Content infrastructure</span>
+              <span data-i18n="tagTeacherAcquisition">Teacher acquisition</span>
+              <span data-i18n="tagCommunity">Community</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="meletoPoint1">Контент для привлечения преподавателей и онлайн-школ к платформе</li>
+              <li data-i18n="meletoPoint2">Дзен-канал с образовательными материалами, включая видеоформаты</li>
+              <li data-i18n="meletoPoint3">Закрытый Telegram для преподавателей: обсуждения, фичи, вовлечение</li>
+              <li data-i18n="meletoPoint4">UX- и продуктовая коммуникация вокруг обучения, онбординга и поддержки</li>
+            </ul>
+            <div class="project-actions">
+              <a class="primary-action" href="https://meleto.org/landing/" target="_blank" rel="noreferrer" data-i18n="meletoSiteAction">Открыть Meleto</a>
+              <a class="secondary-action" href="https://dzen.ru/meleto" target="_blank" rel="noreferrer" data-i18n="meletoDzenAction">Смотреть Дзен</a>
+              <a class="secondary-action" href="https://t.me/meleto_org" target="_blank" rel="noreferrer" data-i18n="meletoTelegramAction">Telegram-канал</a>
+            </div>
+          </div>
+
+        </article>
+
+        <article class="project-panel" id="midlinesoft-panel" role="tabpanel" aria-labelledby="midlinesoft-tab" data-panel="midlinesoft" data-categories="ux-acquisition" data-category="ux-acquisition" data-tags="tutorial onboarding-ux ux-writing product-education telemedicine doctor-engagement" hidden>
+          <div class="preview-frame" aria-label="Превью продукта Medtera" data-i18n-aria-label="midlinePreviewAria">
+            <div class="browser-bar" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <p>Medlinesoft / Medtera</p>
+            </div>
+            <img class="preview-image" src="preview-medtera-ru.png?v=framed-preview" data-preview-ru="preview-medtera-ru.png?v=framed-preview" data-preview-en="preview-medtera-en.png?v=framed-preview" alt="Минималистичное превью продукта Medtera" data-i18n-alt="midlinePreviewAlt">
+          </div>
+
+          <div class="project-copy">
+            <p class="eyebrow" data-i18n="midlineEyebrow">Medlinesoft / Medtera telemedicine platform</p>
+            <h3 data-i18n="midlineTitle">UX-контент и обучение для телемедицинской платформы</h3>
+            <p data-i18n="midlineText">
+              Для Medlinesoft я работала с продуктом Medtera: писала UX-тексты для desktop-платформы
+              и мобильного приложения, собирала обучающий контент и помогала объяснять сложные
+              телемедицинские сценарии врачам, администраторам и внутренним командам.
+            </p>
+            <div class="project-tags" aria-label="Тип проекта" data-i18n-aria-label="projectTagsAria">
+              <span data-i18n="tagUxWriting">UX writing</span>
+              <span data-i18n="tagProductEducation">Product education</span>
+              <span data-i18n="tagTelemedicine">Telemedicine</span>
+              <span data-i18n="tagDoctorEngagement">Doctor engagement</span>
+            </div>
+            <ul class="contribution-list">
+              <li data-i18n="midlinePoint1">UX copy для кнопок, уведомлений, подсказок, onboarding prompts и контекстной помощи</li>
+              <li data-i18n="midlinePoint2">Release notes, feature explainers, manuals, tutorials и инструкции по онбордингу</li>
+              <li data-i18n="midlinePoint3">Webinar scripts и walkthroughs для обучения пользователей продукту</li>
+              <li data-i18n="midlinePoint4">Branded media в Telegram: обновления продукта, экспертные интервью, legal explainers и коммуникация в телемедицине</li>
+            </ul>
+            <div class="impact-block" aria-label="Impact">
+              <h4 data-i18n="impactLabel">Impact</h4>
+              <ul class="impact-list">
+                <li><strong data-i18n="midlineImpact1Value">70%</strong><span data-i18n="midlineImpact1Text">средний процент чтения материалов</span></li>
+                <li><strong data-i18n="midlineImpact2Value">4,2%</strong><span data-i18n="midlineImpact2Text">CTR бренд-медиа</span></li>
+                <li><strong data-i18n="midlineImpact3Value">Entry point</strong><span data-i18n="midlineImpact3Text">медиа стало точкой входа врачей в телемедицину</span></li>
+                <li><strong data-i18n="midlineImpact4Value">рост</strong><span data-i18n="midlineImpact4Text">подписчиков и вовлечённости экспертных каналов</span></li>
+              </ul>
+            </div>
+            <div class="project-actions">
+              <a class="primary-action" href="https://www.medlinesoft.ru/#telemedicine" target="_blank" rel="noreferrer" data-i18n="midlineSiteAction">Смотреть сайт</a>
+              <a class="secondary-action" href="https://dzen.ru/id/65e8918e8d9fb979e14399bc" target="_blank" rel="noreferrer" data-i18n="midlineDzenAction">Интервью в Дзен</a>
+            </div>
+          </div>
+
+          <div class="case-library">
+            <div class="case-library-heading">
+              <p class="eyebrow" data-i18n="midlineLibraryEyebrow">User cases and UX</p>
+              <h4 data-i18n="midlineLibraryTitle">Контент внутри продукта, вокруг продукта и для обучения пользователей</h4>
+            </div>
+            <div class="process-list">
+              <div class="process-item">
+                <span>01</span>
+                <strong data-i18n="midlineProcess1Title">UX Content</strong>
+                <p data-i18n="midlineProcess1Text">Сделать интерфейс понятнее через microcopy: подсказки, уведомления, onboarding prompts и контекстную помощь.</p>
+              </div>
+              <div class="process-item">
+                <span>02</span>
+                <strong data-i18n="midlineProcess2Title">Tutorials</strong>
+                <p data-i18n="midlineProcess2Text">Объяснять функции через manuals, walkthroughs, release notes и обучающие сценарии.</p>
+              </div>
+              <div class="process-item">
+                <span>03</span>
+                <strong data-i18n="midlineProcess3Title">Telemedicine Media</strong>
+                <p data-i18n="midlineProcess3Text">Поддерживать доверие к продукту через Telegram: обновления, экспертные материалы и юридические объяснения.</p>
+              </div>
+              <div class="process-item">
+                <span>04</span>
+                <strong data-i18n="midlineProcess4Title">Interviews</strong>
+                <p data-i18n="midlineProcess4Text">Для публичных примеров контента брать из Дзен только интервью и экспертные разговоры, а не весь поток публикаций.</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">Контакты</p>
+          <h2 id="contact-title" data-i18n="contactTitle">Обсудим проект?</h2>
+        </div>
+        <div class="contact-links" aria-label="Контактные ссылки" data-i18n-aria-label="contactLinksAria">
+          <a href="mailto:anyalomagina@gmail.com" data-i18n="contactEmail">anyalomagina@gmail.com</a>
+          <a href="tel:+972526427588" data-i18n="contactPhone">+972 52 642 7588</a>
+          <a href="https://www.linkedin.com/in/anna-lomagina-639472a6/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js?v=20260616-impact-refresh"></script>
+  </body>
+</html>
